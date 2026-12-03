@@ -1,0 +1,4 @@
+.moon { filter: drop-shadow(0 0 24px #ffd98a88); animation: bob 4s ease-in-out infinite; }
+.eyes { transform-origin: 57px 63px; animation: blink 5s infinite; }
+@keyframes bob { 50% { transform: translateY(-10px) rotate(4deg); } }
+@keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }

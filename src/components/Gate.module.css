@@ -1,0 +1,12 @@
+.gate { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px 16px; text-align: center; }
+.title { font-size: clamp(1.6rem, 6vw, 2.6rem); background: linear-gradient(90deg, var(--gold), var(--rose)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hint { margin: 0; color: var(--soft); font-family: var(--hand); font-size: 1.5rem; }
+.dots { display: flex; gap: 14px; margin: 8px 0; }
+.dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--rose); transition: .2s; }
+.full { background: var(--rose); box-shadow: 0 0 12px var(--rose); transform: scale(1.15); }
+.shake { animation: shake .5s; }
+@keyframes shake { 20%, 60% { transform: translateX(-10px); } 40%, 80% { transform: translateX(10px); } }
+.pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; width: min(78vw, 280px); }
+.key { aspect-ratio: 1.3; border-radius: 18px; border: 1px solid #ffffff2a; background: #ffffff10; font-size: 1.5rem; transition: transform .1s, background .2s; }
+.key:active:not(:disabled) { transform: scale(.9); background: #ff7aa855; }
+.key:disabled { visibility: hidden; }

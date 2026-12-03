@@ -1,0 +1,5 @@
+.hero { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+.stage { width: 100%; height: min(62vh, 520px); }
+.canvas { width: 100%; height: 100%; display: block; }
+.sub { font-family: var(--hand); font-size: 1.6rem; color: var(--soft); animation: nudge 2s ease-in-out infinite; margin: 0; }
+@keyframes nudge { 50% { transform: translateY(8px); } }

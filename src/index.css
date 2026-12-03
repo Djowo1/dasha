@@ -1,0 +1,12 @@
+:root {
+  --bg: #0b0716; --ink: #fdf3f6; --soft: #d9c4d6; --rose: #ff7aa8; --gold: #ffd98a; --card: #1a1230;
+  --serif: 'Playfair Display', Georgia, serif; --hand: 'Caveat', 'Segoe Script', cursive;
+  color-scheme: dark; box-sizing: border-box;
+  padding: env(safe-area-inset-top, 0) env(safe-area-inset-right, 0) env(safe-area-inset-bottom, 0) env(safe-area-inset-left, 0);
+}
+*, *::before, *::after { box-sizing: inherit; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, sans-serif; -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
+img, video, canvas, svg { max-width: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; }
+h1, h2 { font-family: var(--serif); font-weight: 600; margin: 0; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
