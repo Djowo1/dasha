@@ -43,7 +43,10 @@ export default function Hero() {
     let raf, timer, parts = [], targets = [], idx = 0;
 
     const build = () => {
-      const w = wrap.current.clientWidth * dpr, h = wrap.current.clientHeight * dpr;
+      if (!wrap.current) return;
+      const w = Math.round(wrap.current.clientWidth * dpr);
+      const h = Math.round(wrap.current.clientHeight * dpr);
+      if (!w || !h) return;
       c.width = w; c.height = h;
       const gap = Math.max(3, Math.round(w / 120));
       targets = WORDS.map((wd) => sample(wd, w, h, gap));
@@ -53,6 +56,7 @@ export default function Hero() {
     };
     const assign = () => {
       const t = targets[idx];
+      if (!t || !t.length) return;
       parts.forEach((p, i) => {
         const q = t[Math.floor((i * t.length) / parts.length)];
         p.tx = q[0]; p.ty = q[1];

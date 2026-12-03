@@ -15,7 +15,7 @@ import LoveCounter from './components/LoveCounter';
 export default function App() {
   const [open, setOpen] = useState(false);
   const [muted, setMuted] = useState(true);
-  const [pos, setPos] = useState({ x: 16, y: 16 });
+  const [pos, setPos] = useState(() => ({ x: 14, y: typeof window !== 'undefined' ? Math.round(window.innerHeight / 2 - 23) : 300 }));
   const drag = useRef(null);
   const audio = useRef(null);
   const track = config.songs?.[0] || { title: 'My Love', src: config.song };
