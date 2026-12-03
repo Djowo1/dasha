@@ -26,7 +26,7 @@ export default function Gate({ onOpen }) {
     <section className={styles.gate}>
       <Moon size={96} />
       <h1 className={styles.title}>💗 For {config.name}, my moon 🌙 💗</h1>
-      <p className={styles.hint}>{ok ? 'Welcome, my love 🌙' : 'Enter our secret code'}</p>
+      <p className={styles.hint}>{ok ? 'Welcome, my moon 🌙' : 'Enter our secret code'}</p>
       <div className={`${styles.dots} ${bad ? styles.shake : ''}`}>
         {Array.from({ length: len }).map((_, i) => (
           <span key={i} className={`${styles.dot} ${i < code.length ? styles.full : ''}`} />
